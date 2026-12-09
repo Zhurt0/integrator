@@ -1,0 +1,17 @@
+run_date,source,query,hits,relevant,new,gone,error
+2026-12-09,jobindex,"""forward deployed""",13,5,13,0,
+2026-12-09,jobindex,"""deployment strategist""",3,3,0,0,
+2026-12-09,jobindex,"""AI implementation""",3,0,3,0,
+2026-12-09,jobindex,"""AI-implementering""",3,2,3,0,
+2026-12-09,jobindex,"""AI integration""",5,0,5,0,
+2026-12-09,jobindex,"""AI consultant""",1,1,1,0,
+2026-12-09,jobindex,"""AI-konsulent""",2,1,1,0,
+2026-12-09,jobindex,"""AI konsulent""",0,0,0,0,ERROR HTTPError: HTTP Error 429: Too Many Requests
+2026-12-09,jobindex,"""applied AI""",18,4,16,0,
+2026-12-09,jobindex,"""AI engineer""",21,11,11,0,
+2026-12-09,jobindex,"""AI agents""",76,9,58,0,
+2026-12-09,jobindex,"""solutions engineer"" AI",100,19,56,0,
+2026-12-09,thehub,all,45,0,0,0,
+2026-12-09,workable,heyra-io,5,4,5,0,
+2026-12-09,greenhouse,intellishoredk,3,0,3,0,
+2026-12-09,ashby,elevenlabs,87,9,9,0,
