@@ -19,3 +19,8 @@ Bijnens, Humlum & Vanormelingen, *Integrators: The Firm Boundaries of Capital-Sk
 - `snapshots/YYYY-MM-DD.md`: run log for each collection run (queries, new finds, dead links).
 
 Postings disappear quickly. The Heyra Workable posting was already 404 on 2026-12-09, so each run should log status and archive what it can.
+
+## Google Sheet (primary store)
+[AI Integrators Tracker](https://docs.google.com/spreadsheets/d/176xBv_irffdnoyUT-I0-Pfo-s-A0uMtv30QzCrFAcyQ/edit), file id `176xBv_irffdnoyUT-I0-Pfo-s-A0uMtv30QzCrFAcyQ`. It has four tabs: `companies`, `postings`, `funding_news` and `runs`. The CSVs in `data/` mirror it.
+
+Each workday run (about 16:00 Copenhagen time) should **append** rows to this same sheet: new companies, new postings, funding and news items, and one `runs` row. It should also update the `status_at_check` of earlier postings. Appending needs the Google Sheets connector. With only Drive available, the run can't edit the sheet; it should then write to the CSVs here and flag the gap.
