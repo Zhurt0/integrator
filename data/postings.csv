@@ -1,14 +1,26 @@
 company,title,location,posted,observed,status_at_check,url
-Heyra,Forward Deployed Engineer,Copenhagen (on-site),2026-09,2026-12-09,dead_404,https://apply.workable.com/heyra-io/jobs/view/62FAF69F91.md
-Heyra,Forward Deployed Engineer,Copenhagen,2026-09,2026-12-09,unchecked,https://nordictechjobs.com/jobs/4yODvoh1KY
-Heyra,Forward Deployed Engineer,Copenhagen,,2026-12-09,unchecked,https://thehub.io/jobs/6a92238683763633917eb50a
-Heyra,Deployment Strategist,Copenhagen,,2026-12-09,unchecked,https://thehub.io/jobs/6aa88d0ad399ef114c678479
-Tandem,Forward Deployed Engineer,Copenhagen,,2026-12-09,inactive,https://thehub.io/jobs/6a918df1eb2ed4dae7b3469f
-Intellishore,Forward Deployed AI Engineer,Copenhagen,~2026-08,2026-12-09,unchecked,https://job-boards.greenhouse.io/intellishoredk/jobs/7972232003
-ElevenLabs,Forward Deployed Engineer - Software Engineer - Denmark,Denmark (remote),2026-08-18,2026-12-09,unchecked,https://elevenlabs.io/careers/16ed3af9-e4a7-4b59-8767-7771604d9165/forward-deployed-engineer-software-engineer-denmark
-Templafy,Forward Deployed Engineer,Copenhagen (hybrid),2026-10-02,2026-12-09,unchecked,https://jobs.joinimagine.com/companies/templafy/jobs/95523001-forward-deployed-engineer
-Dreamdata,Deployment Strategist - Forward Deployed Engineering,Copenhagen,,2026-12-09,unchecked,https://www.jobindex.dk/jobannonce/r14097951
-Airkit (Salesforce),Forward Deployed Engineer - Denmark,Copenhagen,2026-08,2026-12-09,unchecked,https://jobs.accel.com/companies/airkit-2/jobs/89371395-forward-deployed-engineer-denmark
-Own Company (Salesforce),Forward Deployed Engineer - Denmark,Copenhagen,2026-08,2026-12-09,unchecked,https://jobs.innovationendeavors.com/companies/own-company-2-66a4146c-f9ed-4fda-8482-735f52c9f133/jobs/89373576-forward-deployed-engineer-denmark
-GUBI,Forward Deployed Engineer,Copenhagen,,2026-12-09,likely_closed,https://jobbank.dk/en/job/3132866/gubi-as/forward-deployed-engineer
-CIP Fund Solutions,"Forward Deployed Engineer, CTO Area",Copenhagen,2026-10,2026-12-09,unchecked,https://freehire.me/jobs/forward-deployed-engineer-cto-area-cip-shxhxaep
+Heyra,Forward Deployed Engineer,Copenhagen (on-site),2026-09,2026-12-20,dead_404,https://apply.workable.com/heyra-io/jobs/view/62FAF69F91.md
+Heyra,Forward Deployed Engineer,Copenhagen,2026-09,2026-12-20,dead_410,https://nordictechjobs.com/jobs/4yODvoh1KY
+Heyra,Forward Deployed Engineer,Copenhagen,,2026-12-20,dead_404,https://thehub.io/jobs/6a92238683763633917eb50a
+Heyra,Deployment Strategist,Copenhagen,,2026-12-20,dead_404,https://thehub.io/jobs/6aa88d0ad399ef114c678479
+Tandem,Forward Deployed Engineer,Copenhagen,,2026-12-20,inactive,https://thehub.io/jobs/6a918df1eb2ed4dae7b3469f
+Intellishore,Forward Deployed AI Engineer,Copenhagen,~2026-08,2026-12-20,gone_redirect,https://job-boards.greenhouse.io/intellishoredk/jobs/7972232003
+ElevenLabs,Forward Deployed Engineer - Software Engineer - Denmark,Denmark (remote),2026-08-18,2026-12-20,http_404_unverified,https://elevenlabs.io/careers/16ed3af9-e4a7-4b59-8767-7771604d9165/forward-deployed-engineer-software-engineer-denmark
+Templafy,Forward Deployed Engineer,Copenhagen (hybrid),2026-10-02,2026-12-20,http_200,https://jobs.joinimagine.com/companies/templafy/jobs/95523001-forward-deployed-engineer
+Dreamdata,Deployment Strategist - Forward Deployed Engineering,Copenhagen,,2026-12-20,http_200,https://www.jobindex.dk/jobannonce/r14097951
+Airkit (Salesforce),Forward Deployed Engineer - Denmark,Copenhagen,2026-08,2026-12-20,http_200,https://jobs.accel.com/companies/airkit-2/jobs/89371395-forward-deployed-engineer-denmark
+Own Company (Salesforce),Forward Deployed Engineer - Denmark,Copenhagen,2026-08,2026-12-20,http_200,https://jobs.innovationendeavors.com/companies/own-company-2-66a4146c-f9ed-4fda-8482-735f52c9f133/jobs/89373576-forward-deployed-engineer-denmark
+GUBI,Forward Deployed Engineer,Copenhagen,,2026-12-20,likely_closed,https://jobbank.dk/en/job/3132866/gubi-as/forward-deployed-engineer
+CIP Fund Solutions,"Forward Deployed Engineer, CTO Area",Copenhagen,2026-10,2026-12-20,http_200,https://freehire.me/jobs/forward-deployed-engineer-cto-area-cip-shxhxaep
+Heyra,Associate Forward Deployed Engineer - On-site Copenhagen,Copenhagen,,2026-12-20,listed_in_search,https://www.jobindex.dk/jobannonce/r14142548
+Driversnote,Forward Deployed Engineer,Copenhagen V,2026-12-18,2026-12-20,active,https://www.jobindex.dk/vis-job/r14161550
+Promte,Ansvarlig for Customer Success- og AI-implementering,Copenhagen K,2026-12-17,2026-12-20,active,https://www.jobindex.dk/vis-job/r14159510
+Corti,Forward Deployed Engineer,Copenhagen,,2026-12-20,closed,https://jobs.eifo.dk/companies/corti/jobs/49797296-forward-deployed-engineer
+Maersk Digital,Forward Deployed Engineer,Copenhagen / New York / Shenzhen,,2026-12-20,listed_in_search,https://news.ycombinator.com/threads?id=btatum
+Solita,"Forward Deployed Engineer, AI-native delivery",Finland,,2026-12-20,listed_in_search,https://duunitori.fi/tyopaikat/tyo/forward-deployed-engineer-ai-native-delivery-sssol-20817375
+Solita,"Forward Deployed Engineer, AI/ML",Helsinki/Lahti/Oulu/Tampere/Turku,,2026-12-20,listed_in_search,https://duunitori.fi/tyopaikat/tyo/forward-deployed-engineer-aiml-sssol-20671195
+Solita,"Forward Deployed Engineer, Knowledge Platforms",Finland,,2026-12-20,listed_in_search,https://duunitori.fi/tyopaikat/tyo/forward-deployed-engineer-knowledge-platforms-sssol-20683743
+Wonderful,Forward Deployed Engineer - Sweden,Sweden,,2026-12-20,listed_in_search,https://jobs.insightpartners.com/companies/wonderful-2-031d9955-ddc7-4805-8d8e-4adfea70b9fb/jobs/63812701-forward-deployed-engineer-sweden
+Bemlo,Forward Deployed Engineer,Stockholm,,2026-12-20,listed_in_search,https://www.ycombinator.com/companies/bemlo/jobs/iu2fXpd-forward-deployed-engineer-at-bemlo-w22
+Enode,Forward Deployed Engineer,Oslo,,2026-12-20,listed_in_search,https://rejobs.org/en/renewable-energy-jobs/164484-forward-deployed-engineer-enode-oslo-norway
+ICEYE,Forward Deployed Geospatial Engineer - SAR Intelligence,Espoo,,2026-12-20,listed_in_search,https://jobs.generalcatalyst.com/companies/iceye/jobs/84838773-forward-deployed-geospatial-engineer-sar-intelligence-espoo
