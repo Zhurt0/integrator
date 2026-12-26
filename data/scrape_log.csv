@@ -255,3 +255,35 @@ run_date,source,query,hits,relevant,new,gone,error
 2026-12-24,workable,heyra-io,5,4,0,0,
 2026-12-24,greenhouse,intellishoredk,3,0,1,0,
 2026-12-24,ashby,elevenlabs,70,10,0,0,
+2026-12-25,jobindex,"""forward deployed""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""deployment strategist""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI implementation""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI-implementering""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI integration""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI consultant""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI-konsulent""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI konsulent""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""applied AI""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI engineer""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""AI agents""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,jobindex,"""solutions engineer"" AI",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-25,thehub,all,38,0,0,0,
+2026-12-25,workable,heyra-io,5,4,0,0,
+2026-12-25,greenhouse,intellishoredk,3,0,1,1,
+2026-12-25,ashby,elevenlabs,66,10,1,0,
+2026-12-26,jobindex,"""forward deployed""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""deployment strategist""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI implementation""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI-implementering""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI integration""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI consultant""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI-konsulent""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI konsulent""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""applied AI""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI engineer""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""AI agents""",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,jobindex,"""solutions engineer"" AI",0,0,0,0,ERROR HTTPError: HTTP Error 502: Bad Gateway
+2026-12-26,thehub,all,37,0,0,0,
+2026-12-26,workable,heyra-io,5,4,0,0,
+2026-12-26,greenhouse,intellishoredk,3,0,0,0,
+2026-12-26,ashby,elevenlabs,66,10,0,0,
