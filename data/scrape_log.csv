@@ -303,3 +303,19 @@ run_date,source,query,hits,relevant,new,gone,error
 2026-12-27,workable,heyra-io,5,4,0,0,
 2026-12-27,greenhouse,intellishoredk,3,0,0,0,
 2026-12-27,ashby,elevenlabs,66,10,0,0,
+2026-12-28,jobindex,"""forward deployed""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""deployment strategist""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI implementation""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI-implementering""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI integration""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI consultant""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI-konsulent""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI konsulent""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""applied AI""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI engineer""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""AI agents""",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,jobindex,"""solutions engineer"" AI",0,0,0,0,ERROR Down: HTTP Error 502: Bad Gateway (not retried)
+2026-12-28,thehub,all,37,0,0,0,
+2026-12-28,workable,heyra-io,5,4,0,0,
+2026-12-28,greenhouse,intellishoredk,3,0,0,0,
+2026-12-28,ashby,elevenlabs,63,10,0,0,
